@@ -280,5 +280,10 @@ if (document.getElementById('photo-display')) {
     Photoviewer();
 }
 
+// Back to top button
+window.addEventListener('scroll', () => {
+    document.querySelector('.top-btn')
+        ?.classList.toggle('visible', window.scrollY > 300);
+});
 
 
