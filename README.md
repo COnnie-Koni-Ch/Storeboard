@@ -1,4 +1,4 @@
-GO gogo https://cyberrizuki.github.io/Storeboard/about.html
+GO gogo https://COnnie-Koni-Ch.github.io/Storeboard/about.html
 <br>
 Storeboard means a board of a particular store()
 <br>
